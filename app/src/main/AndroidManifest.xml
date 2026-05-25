@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Izin internet (wajib untuk Firebase & AdMob) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- TETAP ADA — untuk buka galeri -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TumbuhKita">
+
+        <!--
+            AdMob App ID
+            GANTI dengan ID asli dari AdMob Console sebelum publish!
+            Format: ca-app-pub-XXXXXXXXXXXXXXXX~XXXXXXXXXX
+        -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713"/>
+
+        <!-- Splash Screen (launcher utama) -->
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.TumbuhKita.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Auth -->
+        <activity android:name=".ui.auth.LoginActivity"         android:exported="false"/>
+        <activity android:name=".ui.auth.RegisterActivity"      android:exported="false"/>
+        <activity android:name=".ui.auth.ForgotPasswordActivity" android:exported="false"/>
+        <!-- <activity android:name=".ui.auth.OtpVerifyActivity"     android:exported="false"/> -->
+
+        <!-- Main -->
+        <activity android:name=".ui.home.HomeActivity"          android:exported="false"/>
+        <activity android:name=".ui.child.ChildListActivity"    android:exported="false"/>
+        <activity android:name=".ui.child.AddChildActivity"     android:exported="false"/>
+        <activity android:name=".ui.child.GrowthChartActivity"  android:exported="false"/>
+        <activity android:name=".ui.menu.MenuActivity"          android:exported="false"/>
+        <activity android:name=".ui.menu.MenuDetailActivity"    android:exported="false"/>
+       <!-- <activity android:name=".ui.tips.TipsActivity"          android:exported="false"/> -->
+        <activity android:name=".ui.tips.TipsDetailActivity"    android:exported="false"/>
+        <activity android:name=".ui.profile.ProfileActivity"    android:exported="false"/>
+
+
+    </application>
+</manifest>

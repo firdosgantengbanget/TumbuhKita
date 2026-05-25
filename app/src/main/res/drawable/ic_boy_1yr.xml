@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Avatar bayi laki-laki 1 tahun - warna biru muda -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background lingkaran biru muda -->
+    <path android:pathData="M50,50 m-50,0 a50,50 0 1,0 100,0 a50,50 0 1,0 -100,0"
+        android:fillColor="#BBDEFB"/>
+
+    <!-- Badan (baju biru) -->
+    <path android:pathData="M25,85 Q25,65 50,65 Q75,65 75,85 L75,100 L25,100 Z"
+        android:fillColor="#1976D2"/>
+
+    <!-- Leher -->
+    <path android:pathData="M44,63 L44,68 L56,68 L56,63 Z"
+        android:fillColor="#FFCC80"/>
+
+    <!-- Kepala -->
+    <path android:pathData="M50,30 m-18,0 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0"
+        android:fillColor="#FFCC80"/>
+
+    <!-- Rambut pendek bayi laki-laki -->
+    <path android:pathData="M32,28 Q32,14 50,14 Q68,14 68,28 L68,24 Q68,10 50,10 Q32,10 32,24 Z"
+        android:fillColor="#5D4037"/>
+
+    <!-- Mata kiri -->
+    <path android:pathData="M42,28 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#37474F"/>
+
+    <!-- Mata kanan -->
+    <path android:pathData="M58,28 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#37474F"/>
+
+    <!-- Senyum -->
+    <path android:pathData="M44,36 Q50,42 56,36"
+        android:strokeColor="#E65100"
+        android:strokeWidth="1.5"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"/>
+
+    <!-- Pipi kiri -->
+    <path android:pathData="M36,33 m-4,0 a4,2.5 0 1,0 8,0 a4,2.5 0 1,0 -8,0"
+        android:fillColor="#FFAB91"
+        android:fillAlpha="0.6"/>
+
+    <!-- Pipi kanan -->
+    <path android:pathData="M64,33 m-4,0 a4,2.5 0 1,0 8,0 a4,2.5 0 1,0 -8,0"
+        android:fillColor="#FFAB91"
+        android:fillAlpha="0.6"/>
+
+    <!-- Label usia kecil di baju -->
+    <path android:pathData="M40,78 L60,78 L60,86 L40,86 Z"
+        android:fillColor="#1565C0"/>
+
+</vector>

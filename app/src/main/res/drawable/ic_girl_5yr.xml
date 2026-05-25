@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Avatar anak perempuan 5 tahun - tampil percaya diri -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background kuning hangat -->
+    <path android:pathData="M50,50 m-50,0 a50,50 0 1,0 100,0 a50,50 0 1,0 -100,0"
+        android:fillColor="#FFF8E1"/>
+
+    <!-- Badan baju -->
+    <path android:pathData="M16,95 Q16,63 50,63 Q84,63 84,95 L84,100 L16,100 Z"
+        android:fillColor="#F57F17"/>
+
+    <!-- Rok cantik -->
+    <path android:pathData="M16,76 Q33,94 50,92 Q67,94 84,76 L84,95 Q67,100 50,100 Q33,100 16,95 Z"
+        android:fillColor="#F9A825"/>
+
+    <!-- Hiasan rok -->
+    <path android:pathData="M25,84 Q50,80 75,84"
+        android:strokeColor="#FFF176"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"/>
+    <path android:pathData="M28,90 Q50,86 72,90"
+        android:strokeColor="#FFF176"
+        android:strokeWidth="1.5"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"/>
+
+    <!-- Leher -->
+    <path android:pathData="M43,60 L43,65 L57,65 L57,60 Z"
+        android:fillColor="#FFCC80"/>
+
+    <!-- Kepala -->
+    <path android:pathData="M50,31 m-21,0 a21,21 0 1,0 42,0 a21,21 0 1,0 -42,0"
+        android:fillColor="#FFB74D"/>
+
+    <!-- Rambut panjang bergelombang -->
+    <path android:pathData="M29,28 Q29,9 50,9 Q71,9 71,28 L71,16 Q71,3 50,3 Q29,3 29,16 Z"
+        android:fillColor="#BF360C"/>
+
+    <!-- Gelombang rambut kiri -->
+    <path android:pathData="M29,26 Q22,36 24,46 Q26,56 22,60 L28,62 Q32,56 30,46 Q28,36 33,28 Z"
+        android:fillColor="#BF360C"/>
+
+    <!-- Gelombang rambut kanan -->
+    <path android:pathData="M71,26 Q78,36 76,46 Q74,56 78,60 L72,62 Q68,56 70,46 Q72,36 67,28 Z"
+        android:fillColor="#BF360C"/>
+
+    <!-- Mahkota kecil di rambut -->
+    <path android:pathData="M40,8 L43,3 L46,7 L50,2 L54,7 L57,3 L60,8 L56,10 L50,6 L44,10 Z"
+        android:fillColor="#FFD700"/>
+
+    <!-- Bintang di mahkota -->
+    <path android:pathData="M50,5 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0"
+        android:fillColor="#FFF176"/>
+
+    <!-- Mata kiri -->
+    <path android:pathData="M39,30 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0"
+        android:fillColor="#880E4F"/>
+    <path android:pathData="M37,28 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Mata kanan -->
+    <path android:pathData="M61,30 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0"
+        android:fillColor="#880E4F"/>
+    <path android:pathData="M59,28 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Bulu mata lentik kiri -->
+    <path android:pathData="M34,26 L33,23 M38,25 L38,22 M42,26 L43,23 M35,27 L33,25"
+        android:strokeColor="#880E4F"
+        android:strokeWidth="1.4"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"/>
+
+    <!-- Bulu mata lentik kanan -->
+    <path android:pathData="M56,26 L55,23 M60,25 L60,22 M64,26 L65,23 M65,27 L67,25"
+        android:strokeColor="#880E4F"
+        android:strokeWidth="1.4"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"/>
+
+    <!-- Alis melengkung kiri -->
+    <path android:pathData="M34,24 Q39,21 44,23"
+        android:strokeColor="#BF360C"
+        android:strokeWidth="1.8"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"/>
+
+    <!-- Alis melengkung kanan -->
+    <path android:pathData="M56,23 Q61,21 66,24"
+        android:strokeColor="#BF360C"
+        android:strokeWidth="1.8"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"/>
+
+    <!-- Hidung mungil -->
+    <path android:pathData="M47,37 Q50,40 53,37"
+        android:strokeColor="#E65100"
+        android:strokeWidth="1.5"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"/>
+
+    <!-- Senyum percaya diri -->
+    <path android:pathData="M41,44 Q50,53 59,44"
+        android:strokeColor="#880E4F"
+        android:strokeWidth="2.2"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"/>
+
+    <!-- Pipi merah muda -->
+    <path android:pathData="M31,37 m-6,0 a6,3.5 0 1,0 12,0 a6,3.5 0 1,0 -12,0"
+        android:fillColor="#F48FB1"
+        android:fillAlpha="0.65"/>
+    <path android:pathData="M69,37 m-6,0 a6,3.5 0 1,0 12,0 a6,3.5 0 1,0 -12,0"
+        android:fillColor="#F48FB1"
+        android:fillAlpha="0.65"/>
+
+    <!-- Telinga -->
+    <path android:pathData="M29,33 m-4,0 a4,6 0 1,0 8,0 a4,6 0 1,0 -8,0"
+        android:fillColor="#FFB74D"/>
+    <path android:pathData="M71,33 m-4,0 a4,6 0 1,0 8,0 a4,6 0 1,0 -8,0"
+        android:fillColor="#FFB74D"/>
+
+    <!-- Anting kiri -->
+    <path android:pathData="M25,38 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"
+        android:fillColor="#FFD700"/>
+
+    <!-- Anting kanan -->
+    <path android:pathData="M75,38 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -8,0"
+        android:fillColor="#FFD700"/>
+
+</vector>

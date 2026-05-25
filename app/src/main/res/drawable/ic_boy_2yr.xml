@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background -->
+    <path
+        android:pathData="M50,0 A50,50 0 1,1 49.9,0"
+        android:fillColor="#BBDEFB"/>
+
+    <!-- Badan -->
+    <path
+        android:pathData="M22,88 Q22,66 50,66 Q78,66 78,88 L78,100 L22,100 Z"
+        android:fillColor="#1565C0"/>
+
+    <!-- Leher -->
+    <path
+        android:pathData="M44,64 L44,69 L56,69 L56,64 Z"
+        android:fillColor="#FFCC80"/>
+
+    <!-- Kepala -->
+    <path
+        android:pathData="M50,32 m-19,0 a19,19 0 1,0 38,0 a19,19 0 1,0 -38,0"
+        android:fillColor="#FFCC80"/>
+
+    <!-- Rambut -->
+    <path
+        android:pathData="M31,30 Q31,18 50,18 Q69,18 69,30 L69,22 Q69,10 50,10 Q31,10 31,22 Z"
+        android:fillColor="#4E342E"/>
+
+    <!-- Mata kiri -->
+    <path
+        android:pathData="M42,30 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#37474F"/>
+
+    <!-- Mata kanan -->
+    <path
+        android:pathData="M58,30 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#37474F"/>
+
+    <!-- Alis kiri -->
+    <path
+        android:pathData="M39,25 L45,25"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Alis kanan -->
+    <path
+        android:pathData="M55,25 L61,25"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Senyum -->
+    <path
+        android:pathData="M43,38 Q50,44 57,38"
+        android:strokeColor="#E65100"
+        android:strokeWidth="1.8"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"/>
+
+    <!-- Pipi kiri -->
+    <path
+        android:pathData="M35,35 m-4,0 a4,2.5 0 1,0 8,0 a4,2.5 0 1,0 -8,0"
+        android:fillColor="#FFAB91"
+        android:fillAlpha="0.6"/>
+
+    <!-- Pipi kanan -->
+    <path
+        android:pathData="M65,35 m-4,0 a4,2.5 0 1,0 8,0 a4,2.5 0 1,0 -8,0"
+        android:fillColor="#FFAB91"
+        android:fillAlpha="0.6"/>
+
+    <!-- Telinga kiri -->
+    <path
+        android:pathData="M31,32 m-4,0 a4,5 0 1,0 8,0 a4,5 0 1,0 -8,0"
+        android:fillColor="#FFCC80"/>
+
+    <!-- Telinga kanan -->
+    <path
+        android:pathData="M69,32 m-4,0 a4,5 0 1,0 8,0 a4,5 0 1,0 -8,0"
+        android:fillColor="#FFCC80"/>
+
+</vector>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "273942280749",
+    "project_id": "tumbuh-kita-345b8",
+    "storage_bucket": "tumbuh-kita-345b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273942280749:android:35fc2d85fe982295c896a4",
+        "android_client_info": {
+          "package_name": "com.tumbuhkita.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAGru-uLn0oy63h1wuAouVeWv2skFPdOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

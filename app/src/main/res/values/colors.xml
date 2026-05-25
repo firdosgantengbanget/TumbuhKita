@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hijau utama -->
+    <color name="green_primary">#4CAF50</color>
+    <color name="green_dark">#388E3C</color>
+    <color name="green_light">#C8E6C9</color>
+    <color name="green_accent">#66BB6A</color>
+
+    <!-- Status pertumbuhan -->
+    <color name="status_normal">#4CAF50</color>
+    <color name="status_warning">#F44336</color>
+    <color name="status_normal_bg">#E8F5E9</color>
+    <color name="status_warning_bg">#FFEBEE</color>
+
+    <!-- Netral -->
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F5F5F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="black">#000000</color>
+</resources>
